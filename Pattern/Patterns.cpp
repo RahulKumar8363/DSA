@@ -14,12 +14,12 @@
 //     }
 // }
 // int main(){
-//     int n;
+//     int n ;
 //     cin >> n;
 //     print1(n);
 // }
 
-
+    
  
 // 2nd pattern
 // *
@@ -51,6 +51,8 @@
 // 1234
 // 12345
 
+ 
+
 // #include<bits/stdc++.h>
 // using namespace std;
 // void print3(int n){
@@ -77,24 +79,25 @@
 // 12
 //1
 
-#include <iostream>
-using namespace std;
 
-void print4(int n) {
-    for(int i = 1; i <= n; i++) {
-        for(int j = 1; j <=n-i+1; j++) {
-            cout << j;
-        }
-        cout << endl;
-    }
-}
+// #include <iostream>
+// using namespace std;
 
-int main() {
-    int n;
-    cin >> n;
-    print4(n);
-    return 0;
-}
+// void print4(int n) {
+//     for(int i = 1; i <= n; i++) {
+//         for(int j = 1; j <=n-i+1; j++) {
+//             cout << j;
+//         }
+//         cout << endl;
+//     }
+// }
+
+// int main() {
+//     int n;
+//     cin >> n;
+//     print4(n);
+//     return 0;
+// }
 
 
 // pattern 5
@@ -103,6 +106,8 @@ int main() {
 //   *****
 //  *******
 // *********
+
+
 // #include<bits/stdc++.h>
 // using namespace std;
 
@@ -135,6 +140,9 @@ int main() {
 //   *****
 //    ***
 //     *
+
+ 
+
 // #include<bits/stdc++.h>
 // using namespace std;
 
@@ -172,6 +180,47 @@ int main() {
 //   *****
 //    ***
 //     *
+
+
+#include<bits/stdc++.h>
+using namespace std;
+
+void print7(int n){
+
+    // upper half
+    for(int i=1; i<=n; i++){
+        for(int j=1; j<=n-i; j++){
+            cout << " ";
+        }
+        for (int j=1; j<= 2*i-1; j++){
+            cout << "*";
+        }
+        cout << endl;
+    }
+
+
+// lower half
+
+for(int i=1; i<=n; i++){
+    for(int j=1; j<=i-1; j++){
+        cout << " ";
+    }
+    for(int j=1; j<=2*n-(2*i-1); j++){
+        cout << "*";
+    }
+    cout << endl;
+    }
+}
+
+int main(){
+    int t;
+    cin >> t;
+    for(int i=0; i < t; i++){
+        int n;
+        cin >> n;
+        print7(n);
+    }
+}
 
 // #include<bits/stdc++.h>
 // using namespace std;

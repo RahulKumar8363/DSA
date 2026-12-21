@@ -24,3 +24,11 @@ int main() {
 
     return 0;
 }
+
+// 3. Understand the logic
+// - last stores the last element.
+// - The for loop shifts every element one position to the right.
+// - arr[0] = last places the last element at the beginning.
+// 4. Complexity
+// - Time Complexity: \(O(n)\)
+// - Space Complexity: \(O(1)\)
